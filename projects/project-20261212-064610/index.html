@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>لعبة إكس أو</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- شاشة البداية -->
+        <div id="start-screen" class="screen active">
+            <h1>لعبة إكس أو (X-O)</h1>
+            <p>تحدَّ صديقك في جولة حماسية</p>
+            <button id="btn-start" class="main-btn">ابدأ اللعب</button>
+        </div>
+
+        <!-- شاشة اللعب -->
+        <div id="game-screen" class="screen">
+            <div class="status-bar">
+                <div class="score">اللاعب X: <span id="score-x">0</span></div>
+                <div class="turn-info" id="turn-text">دور اللاعب: X</div>
+                <div class="score">اللاعب O: <span id="score-o">0</span></div>
+            </div>
+            
+            <div class="grid" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <button id="btn-reset-game" class="secondary-btn">العودة للقائمة</button>
+        </div>
+
+        <!-- شاشة النهاية -->
+        <div id="end-screen" class="screen">
+            <h2 id="result-text">فاز اللاعب X!</h2>
+            <button id="btn-play-again" class="main-btn">لعب مرة أخرى</button>
+            <button id="btn-home" class="secondary-btn">الرئيسية</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
